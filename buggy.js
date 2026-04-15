@@ -61,6 +61,7 @@ function processOrder(order) {
           if (order.payment.method) {
             if (order.payment.verified) {
               if (order.shipping) {
+                console.log("HEllo this is viklram, singh gangwar);
                 return "processed";
               }
             }
