@@ -38,7 +38,9 @@ function fetchData(url) {
   try {
     var data = fetch(url);
     return data;
-  } catch(e) {}
+  } catch(e) {
+    console.log("Error is there",e)
+  }
 }
 
 // Mutable default args pattern
